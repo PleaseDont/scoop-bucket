@@ -1,7 +1,7 @@
 {
   "version": "0.10.0",
   "description": "Fast and lightweight DB Client made in Rust and GPUI.",
-  "homepage": "https://dbdelve.github.io/",
+  "homepage": "https://dbdelve.github.io",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
@@ -10,7 +10,6 @@
       "extract_dir": "dbdelve-0.10.0-windows-x86_64"
     }
   },
-  "bin": "dbdelve.exe",
   "shortcuts": [["dbdelve.exe", "DBDelve"]],
   "checkver": {
     "github": "https://github.com/ShayanAbbas1/dbdelve"
