@@ -1,0 +1,27 @@
+{
+  "version": "0.1.92",
+  "description": "A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust.",
+  "homepage": "https://nimbra.me",
+  "license": "GPL-3.0-only",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/nimbra-mail/desktop/releases/download/v0.1.92/Nimbra-Portable.zip",
+      "hash": "f8c3f61a302829473349f10e71c9db4899e6f8d29378749327c46f2a423cbcd0"
+    }
+  },
+  "bin": ["nimbra-mcp.exe"],
+  "shortcuts": [["nimbra.exe", "Nimbra"]],
+  "checkver": {
+    "github": "https://github.com/nimbra-mail/desktop"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/nimbra-mail/desktop/releases/download/v$version/Nimbra-Portable.zip"
+      }
+    },
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
+    }
+  }
+}

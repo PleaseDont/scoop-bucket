@@ -26,12 +26,12 @@ scoop update *          # Update all installed packages
 
 ## Available software
 
-| Manifest | Description | Upstream |
-| --- | --- | --- |
-| `nsh` | Command-line tools and runtimes for building Native Shell apps with TSX and Rust. | [longbridge/nsh](https://github.com/longbridge/nsh) |
-| `cat-mail` | Fast, native Rust email client for Linux, macOS, and Windows, with a CLI and local MCP server for AI agents. | [yangkx1024/cat-mail](https://github.com/yangkx1024/cat-mail) |
-| `clash-lite` | Lightweight desktop proxy client built with Rust, NSH, and Concord. Source is available for noncommercial use. | [ClashLite/Clash-Lite](https://github.com/ClashLite/Clash-Lite) |
-| `dbdelve` | Fast and lightweight database client made with Rust and GPUI. | [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve) |
+| Manifest    | Description                                                                                                                                                       | Upstream                                                        |
+| ----------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| `nsh`       | Command-line tools and runtimes for building Native Shell apps with TSX and Rust.                                                                                 | [longbridge/nsh](https://github.com/longbridge/nsh)             |
+| `nimbra`    | A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust. | [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop)   |
+| `clashlite` | Lightweight desktop proxy client built with Rust, NSH, and Concord. Source is available for noncommercial use.                                                    | [ClashLite/Clash-Lite](https://github.com/ClashLite/Clash-Lite) |
+| `dbdelve`   | Fast and lightweight database client made with Rust and GPUI.                                                                                                     | [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve) |
 
 ## Automation
 
