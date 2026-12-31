@@ -18,9 +18,7 @@
   },
   "persist": "data",
   "shortcuts": [["clashlite.exe", "Clash Lite"]],
-  "checkver": {
-    "github": "https://github.com/ClashLite/Clash-Lite"
-  },
+  "checkver": { "github": "https://github.com/ClashLite/Clash-Lite" },
   "autoupdate": {
     "architecture": {
       "64bit": {
@@ -30,8 +28,6 @@
         "url": "https://github.com/ClashLite/Clash-Lite/releases/download/v$version/ClashLite-$version-windows-arm64.zip"
       }
     },
-    "hash": {
-      "url": "$baseurl/SHA256SUMS.txt"
-    }
+    "hash": { "url": "$baseurl/SHA256SUMS.txt" }
   }
 }

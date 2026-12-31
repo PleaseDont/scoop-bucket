@@ -1,37 +1,33 @@
 {
-    "version": "0.12.0",
-    "description": "Command-line tools and runtimes for building Native Shell apps with TSX and Rust.",
-    "homepage": "https://nsh.dev",
-    "license": "Apache-2.0",
-    "suggest": {
-        "vcredist": "extras/vcredist2022"
+  "version": "0.12.0",
+  "description": "Command-line tools and runtimes for building Native Shell apps with TSX and Rust.",
+  "homepage": "https://nsh.dev",
+  "license": "Apache-2.0",
+  "suggest": {
+    "vcredist": "extras/vcredist2022"
+  },
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/longbridge/nsh/releases/download/v0.12.0/nsh-windows-x86_64.zip",
+      "hash": "d2301b25c0356f74ff3fdbcf738a527f0eaec168ede43b5263639e7460073430"
     },
-    "architecture": {
-        "64bit": {
-            "url": "https://github.com/longbridge/nsh/releases/download/v0.12.0/nsh-windows-x86_64.zip",
-            "hash": "d2301b25c0356f74ff3fdbcf738a527f0eaec168ede43b5263639e7460073430"
-        },
-        "arm64": {
-            "url": "https://github.com/longbridge/nsh/releases/download/v0.12.0/nsh-windows-arm64.zip",
-            "hash": "d1f85ef423a95f34018ac3995e8ffd6a31f163f0d7d5bff82ad8c7e27293a606"
-        }
-    },
-    "extract_dir": "nsh",
-    "bin": "bin\\nsh.exe",
-    "checkver": {
-        "github": "https://github.com/longbridge/nsh"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://github.com/longbridge/nsh/releases/download/v$version/nsh-windows-x86_64.zip"
-            },
-            "arm64": {
-                "url": "https://github.com/longbridge/nsh/releases/download/v$version/nsh-windows-arm64.zip"
-            }
-        },
-        "hash": {
-            "url": "$url.sha256"
-        }
+    "arm64": {
+      "url": "https://github.com/longbridge/nsh/releases/download/v0.12.0/nsh-windows-arm64.zip",
+      "hash": "d1f85ef423a95f34018ac3995e8ffd6a31f163f0d7d5bff82ad8c7e27293a606"
     }
+  },
+  "extract_dir": "nsh",
+  "bin": "bin\\nsh.exe",
+  "checkver": { "github": "https://github.com/longbridge/nsh" },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/longbridge/nsh/releases/download/v$version/nsh-windows-x86_64.zip"
+      },
+      "arm64": {
+        "url": "https://github.com/longbridge/nsh/releases/download/v$version/nsh-windows-arm64.zip"
+      }
+    },
+    "hash": { "url": "$url.sha256" }
+  }
 }

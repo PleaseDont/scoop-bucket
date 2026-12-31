@@ -3,22 +3,14 @@
   "description": "Fast and lightweight DB Client made in Rust and GPUI.",
   "homepage": "https://dbdelve.github.io",
   "license": "GPL-3.0-only",
-  "architecture": {
-    "64bit": {
-      "url": "https://github.com/ShayanAbbas1/dbdelve/releases/download/v0.10.0/dbdelve-0.10.0-windows-x86_64.zip",
-      "hash": "bcbf1f13b988815a49eac34a2618f8a8120c7c223aa1be8bcb15183ee2cc6fa9",
-      "extract_dir": "dbdelve-0.10.0-windows-x86_64"
-    }
-  },
+  "url": "https://github.com/ShayanAbbas1/dbdelve/releases/download/v0.10.0/dbdelve-0.10.0-windows-x86_64.zip",
+  "hash": "bcbf1f13b988815a49eac34a2618f8a8120c7c223aa1be8bcb15183ee2cc6fa9",
+  "extract_dir": "dbdelve-0.10.0-windows-x86_64",
   "shortcuts": [["dbdelve.exe", "DBDelve"]],
-  "checkver": {
-    "github": "https://github.com/ShayanAbbas1/dbdelve"
-  },
+  "checkver": { "github": "https://github.com/ShayanAbbas1/dbdelve" },
   "autoupdate": {
-    "architecture": {
-      "64bit": {
-        "url": "https://github.com/ShayanAbbas1/dbdelve/releases/download/v$version/dbdelve-$version-windows-x86_64.zip"
-      }
-    }
+    "url": "https://github.com/ShayanAbbas1/dbdelve/releases/download/v$version/dbdelve-$version-windows-x86_64.zip",
+    "extract_dir": "dbdelve-$version-windows-x86_64",
+    "hash": { "url": "$url.sha256" }
   }
 }
