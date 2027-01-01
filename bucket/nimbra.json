@@ -1,24 +1,20 @@
 {
-    "version": "0.1.93",
-    "description": "A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust.",
-    "homepage": "https://nimbra.me",
-    "license": "GPL-3.0-only",
-    "url": "https://github.com/nimbra-mail/desktop/releases/download/v0.1.93/Nimbra-Portable.zip",
-    "hash": "016f80dbb63d9e938458c5ae46591afd349a4a7f6b45542723ebfb9243acebc0",
-    "bin": "nimbra-mcp.exe",
-    "shortcuts": [
-        [
-            "nimbra.exe",
-            "Nimbra"
-        ]
-    ],
-    "checkver": {
-        "github": "https://github.com/nimbra-mail/desktop"
-    },
-    "autoupdate": {
-        "url": "https://github.com/nimbra-mail/desktop/releases/download/v$version/Nimbra-Portable.zip",
-        "hash": {
-            "url": "$baseurl/SHA256SUMS.txt"
-        }
+  "version": "0.1.93",
+  "description": "A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust.",
+  "homepage": "https://nimbra.me",
+  "license": "GPL-3.0-only",
+  "url": "https://github.com/nimbra-mail/desktop/releases/download/v0.1.93/Nimbra-Portable.zip",
+  "hash": "016f80dbb63d9e938458c5ae46591afd349a4a7f6b45542723ebfb9243acebc0",
+  "bin": "nimbra-mcp.exe",
+  "persist": ["Data", "Cache"],
+  "shortcuts": [["nimbra.exe", "Nimbra"]],
+  "checkver": {
+    "github": "https://github.com/nimbra-mail/desktop"
+  },
+  "autoupdate": {
+    "url": "https://github.com/nimbra-mail/desktop/releases/download/v$version/Nimbra-Portable.zip",
+    "hash": {
+      "url": "$baseurl/SHA256SUMS.txt"
     }
+  }
 }
