@@ -35,7 +35,7 @@ scoop update *          # Update all installed packages
 
 ## Automation
 
-- **Excavator** checks upstream releases every 4 hours and updates manifests when a new version is available.
+- **Excavator** checks upstream releases every 8 hours and updates manifests when a new version is available.
 - **CI** runs the bucket tests on every push and pull request.
 
 Each package is distributed under its own upstream license; see the individual manifest for details.
