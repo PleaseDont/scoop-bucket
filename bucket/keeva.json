@@ -1,0 +1,25 @@
+{
+    "version": "1.2.4",
+    "description": "Local-first KeePass (KDBX 4.0 / 4.1) password manager powered by a shared Rust core.",
+    "homepage": "https://github.com/iamdennisme/keeva",
+    "license": "Apache-2.0",
+    "url": "https://github.com/iamdennisme/keeva/releases/download/v1.2.4/Keeva-1.2.4-windows-x64-portable.zip",
+    "hash": "7aec0c1599685ddc93206b0101479da299c291621101e4728c71fad2c6c0adfd",
+    "extract_dir": "Keeva-1.2.4",
+    "shortcuts": [
+        [
+            "Keeva.exe",
+            "Keeva"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/iamdennisme/keeva"
+    },
+    "autoupdate": {
+        "url": "https://github.com/iamdennisme/keeva/releases/download/v$version/Keeva-$version-windows-x64-portable.zip",
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        },
+        "extract_dir": "Keeva-$version"
+    }
+}

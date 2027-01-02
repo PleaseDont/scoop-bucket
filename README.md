@@ -32,6 +32,7 @@ scoop update *          # Update all installed packages
 | `nimbra`    | A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust. | [nimbra-mail/desktop](https://github.com/nimbra-mail/desktop)   |
 | `clashlite` | Lightweight desktop proxy client built with Rust, NSH, and Concord. Source is available for noncommercial use.                                                    | [ClashLite/Clash-Lite](https://github.com/ClashLite/Clash-Lite) |
 | `dbdelve`   | Fast and lightweight database client made with Rust and GPUI.                                                                                                     | [ShayanAbbas1/dbdelve](https://github.com/ShayanAbbas1/dbdelve) |
+| `keeva`     | Local-first KeePass (KDBX 4.0 / 4.1) password manager powered by a shared Rust core.                                                                              | [iamdennisme/keeva](https://github.com/iamdennisme/keeva)       |
 
 ## Automation
 
